@@ -77,8 +77,8 @@
   },
   {
    "rule": "duplicate of a direct source",
-   "source_id": "gn-euipo",
-   "title": "Trademark filing data could provide early signals of recession risk, new EUIPO study finds"
+   "source_id": "gn-ukipo-commentary",
+   "title": "Gymshark in trademark battle that threatens future of small fitness business | Intellectual property"
   },
   {
    "rule": "include",
@@ -101,7 +101,7 @@
    "title": "Signal Moves to Block AI Agents"
   }
  ],
- "finished_at": "2026-11-28T23:43:54Z",
+ "finished_at": "2026-11-29T07:36:18Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -153,7 +153,7 @@
    "status": "ok"
   },
   "c21": {
-   "entries": 22,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -291,32 +291,32 @@
    "status": "ok"
   },
   "gn-bbc-charter": {
-   "entries": 93,
-   "new": 6,
+   "entries": 100,
+   "new": 7,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
-   "entries": 100,
-   "new": 1,
+   "entries": 95,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 91,
+   "entries": 89,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 3,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 23,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -327,20 +327,20 @@
    "status": "ok"
   },
   "gn-ebu": {
-   "entries": 66,
+   "entries": 100,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-epo": {
-   "entries": 100,
+   "entries": 85,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-euipo": {
-   "entries": 100,
-   "new": 0,
+   "entries": 56,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -357,50 +357,50 @@
    "status": "ok"
   },
   "gn-parliament-media": {
-   "entries": 100,
+   "entries": 55,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-pressgazette": {
-   "entries": 67,
+   "entries": 100,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-psm": {
-   "entries": 51,
+   "entries": 50,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
-   "entries": 25,
-   "new": 0,
+   "entries": 100,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-upc": {
-   "entries": 29,
-   "new": 0,
+   "entries": 100,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-wipr": {
-   "entries": 100,
+   "entries": 68,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -453,10 +453,8 @@
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 0,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "jdsupra-ip": {
    "error": "AttributeError: object has no attribute 'version'",
@@ -612,13 +610,13 @@
   },
   "variety-business": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
    "entries": 10,
-   "new": 2,
+   "new": 9,
    "revised": 0,
    "status": "ok"
   },
@@ -629,10 +627,8 @@
    "status": "ok"
   },
   "vlv": {
-   "entries": 10,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "wipo-press": {
    "entries": 10,
@@ -647,13 +643,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-11-28T23:43:12Z",
+ "started_at": "2026-11-29T07:35:36Z",
  "totals": {
-  "dropped": 201,
-  "entries": 2613,
-  "failing": 2,
-  "new": 37,
-  "ok": 89,
+  "dropped": 202,
+  "entries": 2657,
+  "failing": 4,
+  "new": 29,
+  "ok": 87,
   "revised": 0
  }
 }
