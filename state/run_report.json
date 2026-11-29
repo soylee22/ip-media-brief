@@ -77,8 +77,8 @@
   },
   {
    "rule": "duplicate of a direct source",
-   "source_id": "gn-ukipo-commentary",
-   "title": "Gymshark in trademark battle that threatens future of small fitness business | Intellectual property"
+   "source_id": "gn-euipo",
+   "title": "Trademark filing data could provide early signals of recession risk, new EUIPO study finds"
   },
   {
    "rule": "include",
@@ -101,7 +101,7 @@
    "title": "Signal Moves to Block AI Agents"
   }
  ],
- "finished_at": "2026-11-29T07:36:18Z",
+ "finished_at": "2026-11-29T17:57:07Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -129,8 +129,8 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 23,
-   "new": 0,
+   "entries": 21,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -165,7 +165,7 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 7,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -213,7 +213,7 @@
    "status": "ok"
   },
   "deadline-channel4": {
-   "entries": 12,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -292,18 +292,18 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 7,
-   "revised": 0,
+   "new": 20,
+   "revised": 1,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
-   "entries": 95,
-   "new": 3,
+   "entries": 90,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 89,
+   "entries": 48,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -333,14 +333,14 @@
    "status": "ok"
   },
   "gn-epo": {
-   "entries": 85,
+   "entries": 86,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-euipo": {
-   "entries": 56,
-   "new": 1,
+   "entries": 100,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -351,13 +351,13 @@
    "status": "ok"
   },
   "gn-managingip": {
-   "entries": 41,
+   "entries": 100,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-parliament-media": {
-   "entries": 55,
+   "entries": 56,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -375,14 +375,14 @@
    "status": "ok"
   },
   "gn-sep-frand": {
-   "entries": 100,
-   "new": 4,
+   "entries": 25,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-ukipo-commentary": {
-   "entries": 100,
-   "new": 2,
+   "entries": 41,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -393,14 +393,14 @@
    "status": "ok"
   },
   "gn-wipr": {
-   "entries": 68,
+   "entries": 66,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -412,7 +412,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 0,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -430,12 +430,12 @@
   },
   "iam": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipdraughts": {
-   "entries": 4,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -448,13 +448,15 @@
   },
   "ipkat": {
    "entries": 20,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 15,
+   "new": 1,
+   "revised": 0,
+   "status": "ok"
   },
   "jdsupra-ip": {
    "error": "AttributeError: object has no attribute 'version'",
@@ -526,7 +528,7 @@
   },
   "patentlyo": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -537,7 +539,7 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 0,
+   "entries": 151,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -615,8 +617,8 @@
    "status": "ok"
   },
   "variety-global": {
-   "entries": 10,
-   "new": 9,
+   "entries": 20,
+   "new": 10,
    "revised": 0,
    "status": "ok"
   },
@@ -627,8 +629,10 @@
    "status": "ok"
   },
   "vlv": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 10,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "wipo-press": {
    "entries": 10,
@@ -638,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-11-29T07:35:36Z",
+ "started_at": "2026-11-29T17:56:24Z",
  "totals": {
-  "dropped": 202,
-  "entries": 2657,
-  "failing": 4,
-  "new": 29,
-  "ok": 87,
-  "revised": 0
+  "dropped": 203,
+  "entries": 2741,
+  "failing": 2,
+  "new": 45,
+  "ok": 89,
+  "revised": 1
  }
 }
