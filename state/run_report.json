@@ -81,6 +81,11 @@
    "title": "Trademark filing data could provide early signals of recession risk, new EUIPO study finds"
   },
   {
+   "rule": "duplicate of a direct source",
+   "source_id": "gn-ukipo-commentary",
+   "title": "Gymshark in trademark battle that threatens future of small fitness business | Intellectual property"
+  },
+  {
    "rule": "include",
    "source_id": "eff",
    "title": "Rad Gifts That Fund the Fight: EFF's Holiday Merch Guide for 2026"
@@ -94,14 +99,9 @@
    "rule": "include",
    "source_id": "eff",
    "title": "New York and California Age Gating Rules Go Into Effect in the New Year"
-  },
-  {
-   "rule": "include",
-   "source_id": "eff",
-   "title": "Signal Moves to Block AI Agents"
   }
  ],
- "finished_at": "2026-11-29T17:57:07Z",
+ "finished_at": "2026-11-30T00:23:59Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -129,7 +129,7 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 21,
+   "entries": 22,
    "new": 3,
    "revised": 0,
    "status": "ok"
@@ -171,7 +171,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 30,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -202,7 +202,7 @@
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -213,7 +213,7 @@
    "status": "ok"
   },
   "deadline-channel4": {
-   "entries": 0,
+   "entries": 12,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -225,7 +225,7 @@
    "status": "ok"
   },
   "deadline-itv": {
-   "entries": 12,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -292,25 +292,25 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 20,
+   "new": 17,
    "revised": 1,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
-   "entries": 90,
-   "new": 0,
+   "entries": 93,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 48,
+   "entries": 87,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -321,7 +321,7 @@
    "status": "ok"
   },
   "gn-copyright-ai-uk": {
-   "entries": 33,
+   "entries": 100,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -351,57 +351,57 @@
    "status": "ok"
   },
   "gn-managingip": {
-   "entries": 100,
+   "entries": 40,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-parliament-media": {
-   "entries": 56,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
-  },
-  "gn-pressgazette": {
    "entries": 100,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
+  "gn-pressgazette": {
+   "entries": 64,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
+  },
   "gn-psm": {
-   "entries": 50,
+   "entries": 100,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
-   "entries": 25,
-   "new": 0,
+   "entries": 100,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-ukipo-commentary": {
-   "entries": 41,
+   "entries": 100,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-upc": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-wipr": {
-   "entries": 66,
+   "entries": 67,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 1,
-   "revised": 0,
+   "new": 0,
+   "revised": 1,
    "status": "ok"
   },
   "guardian-ip": {
@@ -412,8 +412,8 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 3,
-   "revised": 0,
+   "new": 1,
+   "revised": 1,
    "status": "ok"
   },
   "guardian-tv-industry": {
@@ -423,14 +423,14 @@
    "status": "ok"
   },
   "hbbtv": {
-   "entries": 0,
+   "entries": 12,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "iam": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -448,22 +448,22 @@
   },
   "ipkat": {
    "entries": 20,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 15,
-   "new": 1,
+   "error": "HTTP 415",
+   "status": "error"
+  },
+  "jdsupra-ip": {
+   "entries": 50,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
-  "jdsupra-ip": {
-   "error": "AttributeError: object has no attribute 'version'",
-   "status": "error"
-  },
   "journalism-co-uk": {
-   "entries": 0,
+   "entries": 15,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -493,7 +493,7 @@
    "status": "ok"
   },
   "media-leader": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -528,7 +528,7 @@
   },
   "patentlyo": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -539,7 +539,7 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 151,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -558,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -581,8 +581,8 @@
    "status": "ok"
   },
   "technollama": {
-   "entries": 0,
-   "new": 0,
+   "entries": 8,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -617,8 +617,8 @@
    "status": "ok"
   },
   "variety-global": {
-   "entries": 20,
-   "new": 10,
+   "entries": 10,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -629,10 +629,8 @@
    "status": "ok"
   },
   "vlv": {
-   "entries": 10,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "wipo-press": {
    "entries": 10,
@@ -642,18 +640,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-11-29T17:56:24Z",
+ "started_at": "2026-11-30T00:23:16Z",
  "totals": {
-  "dropped": 203,
-  "entries": 2741,
-  "failing": 2,
-  "new": 45,
-  "ok": 89,
-  "revised": 1
+  "dropped": 223,
+  "entries": 2863,
+  "failing": 3,
+  "new": 29,
+  "ok": 88,
+  "revised": 3
  }
 }
