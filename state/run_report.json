@@ -101,7 +101,7 @@
    "title": "Legislative proposals to address broadband rollout in leasehold flats"
   }
  ],
- "finished_at": "2026-12-05T18:06:00Z",
+ "finished_at": "2026-12-06T00:11:13Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -136,7 +136,7 @@
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -165,7 +165,7 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 0,
+   "entries": 7,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -219,8 +219,8 @@
    "status": "ok"
   },
   "deadline-international": {
-   "entries": 12,
-   "new": 3,
+   "entries": 24,
+   "new": 12,
    "revised": 0,
    "status": "ok"
   },
@@ -292,18 +292,18 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 9,
+   "new": 11,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 94,
+   "entries": 95,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -340,7 +340,7 @@
   },
   "gn-euipo": {
    "entries": 100,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -357,10 +357,8 @@
    "status": "ok"
   },
   "gn-parliament-media": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 429",
+   "status": "error"
   },
   "gn-pressgazette": {
    "entries": 100,
@@ -370,13 +368,13 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -430,12 +428,12 @@
   },
   "iam": {
    "entries": 100,
-   "new": 20,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipdraughts": {
-   "entries": 0,
+   "entries": 4,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -539,14 +537,16 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 151,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
-   "error": "RemoteProtocolError: Server disconnected without sending a response.",
-   "status": "error"
+   "entries": 10,
+   "new": 1,
+   "revised": 0,
+   "status": "ok"
   },
   "reuters-institute": {
    "entries": 0,
@@ -580,13 +580,13 @@
   },
   "technollama": {
    "entries": 8,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "thr-business": {
    "entries": 10,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -617,7 +617,7 @@
   "variety-global": {
    "entries": 10,
    "new": 2,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "via-la": {
@@ -640,18 +640,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-05T18:05:16Z",
+ "started_at": "2026-12-06T00:10:29Z",
  "totals": {
-  "dropped": 188,
-  "entries": 3137,
+  "dropped": 189,
+  "entries": 2920,
   "failing": 3,
-  "new": 45,
+  "new": 29,
   "ok": 88,
-  "revised": 1
+  "revised": 0
  }
 }
