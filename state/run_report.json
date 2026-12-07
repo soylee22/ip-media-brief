@@ -101,7 +101,7 @@
    "title": "Legislative proposals to address broadband rollout in leasehold flats"
   }
  ],
- "finished_at": "2026-12-06T17:57:28Z",
+ "finished_at": "2026-12-07T00:19:52Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -117,7 +117,7 @@
    "status": "ok"
   },
   "avanci": {
-   "entries": 5,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -129,9 +129,9 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 21,
-   "new": 4,
-   "revised": 1,
+   "entries": 23,
+   "new": 0,
+   "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
@@ -160,19 +160,19 @@
   },
   "channel4-press": {
    "entries": 9,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 7,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 30,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -183,7 +183,7 @@
    "status": "ok"
   },
   "copyright-alliance": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -208,7 +208,7 @@
   },
   "deadline-business": {
    "entries": 12,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -220,12 +220,12 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "deadline-itv": {
-   "entries": 12,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -292,18 +292,18 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 30,
-   "revised": 1,
+   "new": 23,
+   "revised": 3,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 91,
+   "entries": 93,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -316,7 +316,7 @@
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 1,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -358,7 +358,7 @@
   },
   "gn-parliament-media": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -376,19 +376,19 @@
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-upc": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -412,7 +412,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 5,
+   "new": 1,
    "revised": 1,
    "status": "ok"
   },
@@ -430,12 +430,12 @@
   },
   "iam": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipdraughts": {
-   "entries": 4,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -448,24 +448,22 @@
   },
   "ipkat": {
    "entries": 19,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 15,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "jdsupra-ip": {
-   "entries": 50,
-   "new": 15,
-   "revised": 0,
-   "status": "ok"
+   "error": "AttributeError: object has no attribute 'version'",
+   "status": "error"
   },
   "journalism-co-uk": {
-   "entries": 0,
+   "entries": 15,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -495,8 +493,8 @@
    "status": "ok"
   },
   "media-leader": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -530,7 +528,7 @@
   },
   "patentlyo": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -541,7 +539,7 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 151,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -607,7 +605,7 @@
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -620,7 +618,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -644,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-06T17:56:45Z",
+ "started_at": "2026-12-07T00:19:08Z",
  "totals": {
-  "dropped": 208,
-  "entries": 3205,
-  "failing": 1,
-  "new": 76,
-  "ok": 90,
-  "revised": 3
+  "dropped": 193,
+  "entries": 2960,
+  "failing": 2,
+  "new": 35,
+  "ok": 89,
+  "revised": 4
  }
 }
