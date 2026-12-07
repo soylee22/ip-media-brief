@@ -101,7 +101,7 @@
    "title": "Legislative proposals to address broadband rollout in leasehold flats"
   }
  ],
- "finished_at": "2026-12-07T00:19:52Z",
+ "finished_at": "2026-12-07T13:39:58Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -111,13 +111,13 @@
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 0,
-   "new": 0,
+   "entries": 20,
+   "new": 18,
    "revised": 0,
    "status": "ok"
   },
   "avanci": {
-   "entries": 0,
+   "entries": 5,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -129,14 +129,14 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 23,
-   "new": 0,
+   "entries": 22,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -147,14 +147,14 @@
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 0,
-   "new": 0,
+   "entries": 20,
+   "new": 9,
    "revised": 0,
    "status": "ok"
   },
   "c21": {
-   "entries": 0,
-   "new": 0,
+   "entries": 22,
+   "new": 14,
    "revised": 0,
    "status": "ok"
   },
@@ -171,8 +171,8 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 0,
-   "new": 0,
+   "entries": 30,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -183,7 +183,7 @@
    "status": "ok"
   },
   "copyright-alliance": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -202,13 +202,13 @@
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "deadline-business": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -220,12 +220,12 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 1,
+   "new": 7,
    "revised": 0,
    "status": "ok"
   },
   "deadline-itv": {
-   "entries": 0,
+   "entries": 12,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -249,7 +249,7 @@
    "status": "ok"
   },
   "enders": {
-   "entries": 4,
+   "entries": 2,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -267,43 +267,43 @@
    "status": "ok"
   },
   "fcl-patent-search": {
-   "entries": 0,
+   "entries": 50,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "fcl-patents-court": {
-   "entries": 0,
-   "new": 0,
+   "entries": 50,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "fcl-trade-marks": {
-   "entries": 0,
+   "entries": 50,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ft-media": {
    "entries": 25,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 23,
-   "revised": 3,
+   "new": 17,
+   "revised": 1,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 0,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 93,
+   "entries": 90,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -316,7 +316,7 @@
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 3,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -328,7 +328,7 @@
   },
   "gn-ebu": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -340,7 +340,7 @@
   },
   "gn-euipo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -370,13 +370,13 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -412,8 +412,8 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 1,
-   "revised": 1,
+   "new": 3,
+   "revised": 0,
    "status": "ok"
   },
   "guardian-tv-industry": {
@@ -430,7 +430,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -441,8 +441,8 @@
    "status": "ok"
   },
   "ipfray": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -453,8 +453,8 @@
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 0,
-   "new": 0,
+   "entries": 15,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -464,19 +464,19 @@
   },
   "journalism-co-uk": {
    "entries": 15,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "kluwer-copyright": {
    "entries": 7,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -494,12 +494,12 @@
   },
   "media-leader": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "niemanlab": {
-   "entries": 0,
+   "entries": 30,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -539,8 +539,8 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 0,
-   "new": 0,
+   "entries": 151,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -551,7 +551,7 @@
    "status": "ok"
   },
   "reuters-institute": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -570,7 +570,7 @@
   },
   "sky-newsroom": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -588,13 +588,13 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "tvbeurope": {
-   "entries": 0,
-   "new": 0,
+   "entries": 20,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -605,20 +605,20 @@
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-business": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
-   "entries": 10,
-   "new": 2,
+   "entries": 20,
+   "new": 12,
    "revised": 0,
    "status": "ok"
   },
@@ -642,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-07T00:19:08Z",
+ "started_at": "2026-12-07T13:39:13Z",
  "totals": {
-  "dropped": 193,
-  "entries": 2960,
+  "dropped": 198,
+  "entries": 3469,
   "failing": 2,
-  "new": 35,
+  "new": 116,
   "ok": 89,
-  "revised": 4
+  "revised": 1
  }
 }
