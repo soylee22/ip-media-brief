@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "gemini_calls": 0,
  "gemini_state": "no_key",
- "ollama_calls": 44,
+ "ollama_calls": 20,
  "ollama_state": "ok"
 }

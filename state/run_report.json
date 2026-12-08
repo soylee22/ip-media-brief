@@ -101,18 +101,18 @@
    "title": "Legislative proposals to address broadband rollout in leasehold flats"
   }
  ],
- "finished_at": "2026-12-07T13:39:58Z",
+ "finished_at": "2026-12-08T04:27:22Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 20,
-   "new": 18,
+   "entries": 10,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -129,14 +129,14 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 22,
-   "new": 2,
+   "entries": 28,
+   "new": 5,
    "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -147,14 +147,14 @@
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 20,
-   "new": 9,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "c21": {
    "entries": 22,
-   "new": 14,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -165,14 +165,14 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 0,
+   "entries": 7,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "cityam-media": {
    "entries": 30,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -183,20 +183,20 @@
    "status": "ok"
   },
   "copyright-alliance": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "creative-commons": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "dcms": {
    "entries": 99,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -207,9 +207,9 @@
    "status": "ok"
   },
   "deadline-business": {
-   "entries": 12,
-   "new": 1,
-   "revised": 0,
+   "entries": 24,
+   "new": 12,
+   "revised": 1,
    "status": "ok"
   },
   "deadline-channel4": {
@@ -220,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 7,
+   "new": 10,
    "revised": 0,
    "status": "ok"
   },
@@ -255,7 +255,7 @@
    "status": "ok"
   },
   "fcl-copyright": {
-   "entries": 0,
+   "entries": 50,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -267,56 +267,56 @@
    "status": "ok"
   },
   "fcl-patent-search": {
-   "entries": 50,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "fcl-patents-court": {
-   "entries": 50,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "fcl-trade-marks": {
-   "entries": 50,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ft-media": {
    "entries": 25,
-   "new": 2,
-   "revised": 0,
+   "new": 3,
+   "revised": 2,
    "status": "ok"
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 17,
-   "revised": 1,
+   "new": 16,
+   "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 3,
+   "new": 6,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 90,
+   "entries": 91,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 1,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -328,19 +328,19 @@
   },
   "gn-ebu": {
    "entries": 100,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-epo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-euipo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -364,19 +364,19 @@
   },
   "gn-pressgazette": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-psm": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -394,13 +394,13 @@
   },
   "gn-wipr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -412,8 +412,8 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 3,
-   "revised": 0,
+   "new": 7,
+   "revised": 1,
    "status": "ok"
   },
   "guardian-tv-industry": {
@@ -442,19 +442,19 @@
   },
   "ipfray": {
    "entries": 10,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "ipkat": {
    "entries": 19,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
    "entries": 15,
-   "new": 1,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -464,19 +464,19 @@
   },
   "journalism-co-uk": {
    "entries": 15,
-   "new": 4,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "kluwer-copyright": {
    "entries": 7,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -500,7 +500,7 @@
   },
   "niemanlab": {
    "entries": 30,
-   "new": 0,
+   "new": 12,
    "revised": 0,
    "status": "ok"
   },
@@ -510,7 +510,7 @@
   },
   "oin": {
    "entries": 10,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -521,7 +521,7 @@
    "status": "ok"
   },
   "osi": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -533,20 +533,20 @@
    "status": "ok"
   },
   "plagiarism-today": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "podnews": {
-   "entries": 151,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 5,
    "revised": 0,
    "status": "ok"
   },
@@ -558,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -570,13 +570,13 @@
   },
   "sky-newsroom": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "streaming-media": {
    "entries": 25,
-   "new": 0,
+   "new": 6,
    "revised": 0,
    "status": "ok"
   },
@@ -588,13 +588,13 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 1,
-   "revised": 0,
+   "new": 9,
+   "revised": 1,
    "status": "ok"
   },
   "tvbeurope": {
-   "entries": 20,
-   "new": 4,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -617,8 +617,8 @@
    "status": "ok"
   },
   "variety-global": {
-   "entries": 20,
-   "new": 12,
+   "entries": 10,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -647,13 +647,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-07T13:39:13Z",
+ "started_at": "2026-12-08T04:26:37Z",
  "totals": {
-  "dropped": 198,
-  "entries": 3469,
+  "dropped": 201,
+  "entries": 3234,
   "failing": 2,
-  "new": 116,
+  "new": 133,
   "ok": 89,
-  "revised": 1
+  "revised": 5
  }
 }
