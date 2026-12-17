@@ -8,6 +8,16 @@
   {
    "rule": "include",
    "source_id": "dsit-ip",
+   "title": "DSIT: senior officials' business expenses, hospitality and meetings"
+  },
+  {
+   "rule": "include",
+   "source_id": "dsit-ip",
+   "title": "DSIT: senior officials' business expenses and hospitality: July to September 2026"
+  },
+  {
+   "rule": "include",
+   "source_id": "dsit-ip",
    "title": "​​Evaluation of the 5G Testbeds and Trials programme​"
   },
   {
@@ -66,42 +76,32 @@
    "title": "GDS Responsible AI Advisory Panel: meeting summaries"
   },
   {
-   "rule": "include",
-   "source_id": "dsit-ip",
-   "title": "DESNZ: Warm Homes: Local Grant"
-  },
-  {
-   "rule": "include",
-   "source_id": "dsit-ip",
-   "title": "DESNZ: Find ways to save energy in your home"
-  },
-  {
-   "rule": "include",
-   "source_id": "dsit-ip",
-   "title": "DCMS: Structured Information From Text (SIFT)"
-  },
-  {
-   "rule": "include",
-   "source_id": "dsit-ip",
-   "title": "DCMS Sectors Economic Estimates"
-  },
-  {
-   "rule": "include",
-   "source_id": "dsit-ip",
-   "title": "Find out how algorithmic tools are used in public organisations"
-  },
-  {
-   "rule": "include",
-   "source_id": "dsit-ip",
-   "title": "HMPPS: Assisted Intelligence Sanitisation"
-  },
-  {
    "rule": "duplicate of a direct source",
    "source_id": "gn-sep-frand",
    "title": "Following the Supreme Court's ruling, everyone feels like a winner"
+  },
+  {
+   "rule": "duplicate of a direct source",
+   "source_id": "gn-copyright-ai-uk",
+   "title": "Stability's UK appeal victory leaves AI-copyright risks unresolved"
+  },
+  {
+   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
+   "source_id": "iam",
+   "title": "Year in review: National security concerns reshape global trade secret enforcement"
+  },
+  {
+   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
+   "source_id": "iam",
+   "title": "Year in review: China sharpens its approach to global SEP disputes"
+  },
+  {
+   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
+   "source_id": "wtr",
+   "title": "EU opens DSA review: why brand owners should speak up"
   }
  ],
- "finished_at": "2026-12-17T06:00:36Z",
+ "finished_at": "2026-12-17T13:16:59Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -111,14 +111,16 @@
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 9,
    "revised": 0,
    "status": "ok"
   },
   "avanci": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 0,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "barb": {
    "entries": 0,
@@ -127,15 +129,15 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 23,
-   "new": 1,
+   "entries": 16,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
    "new": 1,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "bbcstudios": {
@@ -145,14 +147,14 @@
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 0,
-   "new": 0,
+   "entries": 20,
+   "new": 10,
    "revised": 0,
    "status": "ok"
   },
   "c21": {
    "entries": 22,
-   "new": 1,
+   "new": 11,
    "revised": 0,
    "status": "ok"
   },
@@ -163,14 +165,14 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 7,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "cityam-media": {
    "entries": 30,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -200,14 +202,14 @@
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "deadline-business": {
    "entries": 12,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "deadline-channel4": {
@@ -218,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 0,
+   "new": 8,
    "revised": 0,
    "status": "ok"
   },
@@ -290,31 +292,31 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 25,
-   "revised": 0,
+   "new": 22,
+   "revised": 2,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 88,
+   "entries": 89,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -332,13 +334,13 @@
   },
   "gn-epo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-euipo": {
    "entries": 100,
-   "new": 3,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -368,31 +370,31 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 3,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-upc": {
    "entries": 100,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
   "gn-wipr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -404,7 +406,7 @@
   },
   "guardian-ip": {
    "entries": 20,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -439,8 +441,10 @@
    "status": "ok"
   },
   "ipfray": {
-   "error": "ConnectTimeout: timed out",
-   "status": "error"
+   "entries": 10,
+   "new": 3,
+   "revised": 0,
+   "status": "ok"
   },
   "ipkat": {
    "entries": 19,
@@ -450,7 +454,7 @@
   },
   "ipwatchdog": {
    "entries": 15,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -459,14 +463,14 @@
    "status": "error"
   },
   "journalism-co-uk": {
-   "entries": 0,
-   "new": 0,
+   "entries": 15,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -478,7 +482,7 @@
   },
   "kluwer-patent": {
    "entries": 7,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -490,7 +494,7 @@
   },
   "media-leader": {
    "entries": 10,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -512,7 +516,7 @@
   },
   "openuk": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -535,14 +539,14 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 0,
-   "new": 0,
+   "entries": 151,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -553,8 +557,8 @@
    "status": "ok"
   },
   "screen-daily": {
-   "entries": 5,
-   "new": 0,
+   "entries": 4,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -566,7 +570,7 @@
   },
   "sky-newsroom": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -577,29 +581,31 @@
    "status": "ok"
   },
   "technollama": {
-   "error": "ConnectTimeout: timed out",
-   "status": "error"
-  },
-  "thr-business": {
-   "entries": 10,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
-  },
-  "tvbeurope": {
    "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
+  "thr-business": {
+   "entries": 10,
+   "new": 2,
+   "revised": 0,
+   "status": "ok"
+  },
+  "tvbeurope": {
+   "entries": 20,
+   "new": 4,
+   "revised": 0,
+   "status": "ok"
+  },
   "ukipo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -612,7 +618,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 1,
+   "new": 9,
    "revised": 0,
    "status": "ok"
   },
@@ -623,8 +629,10 @@
    "status": "ok"
   },
   "vlv": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 10,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "wipo-press": {
    "entries": 10,
@@ -634,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 0,
+   "new": 5,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-17T05:59:21Z",
+ "started_at": "2026-12-17T13:16:14Z",
  "totals": {
   "dropped": 212,
-  "entries": 3005,
-  "failing": 6,
-  "new": 42,
-  "ok": 85,
+  "entries": 3237,
+  "failing": 2,
+  "new": 121,
+  "ok": 89,
   "revised": 2
  }
 }
