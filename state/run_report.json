@@ -101,18 +101,18 @@
    "title": "Following the Supreme Court's ruling, everyone feels like a winner"
   }
  ],
- "finished_at": "2026-12-16T17:21:02Z",
+ "finished_at": "2026-12-17T00:13:01Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "advanced-television": {
    "entries": 10,
-   "new": 8,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -130,37 +130,37 @@
   },
   "bbc-news-entertainment": {
    "entries": 22,
-   "new": 9,
+   "new": 5,
    "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 3,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "bbcstudios": {
    "entries": 3,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 20,
-   "new": 10,
+   "entries": 10,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "c21": {
    "entries": 22,
-   "new": 10,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "channel4-press": {
    "entries": 9,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -172,7 +172,7 @@
   },
   "cityam-media": {
    "entries": 30,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -183,8 +183,8 @@
    "status": "ok"
   },
   "copyright-alliance": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -196,19 +196,19 @@
   },
   "dcms": {
    "entries": 99,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "deadline-business": {
    "entries": 12,
-   "new": 8,
+   "new": 7,
    "revised": 0,
    "status": "ok"
   },
@@ -219,8 +219,8 @@
    "status": "ok"
   },
   "deadline-international": {
-   "entries": 24,
-   "new": 14,
+   "entries": 12,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -255,8 +255,8 @@
    "status": "ok"
   },
   "fcl-copyright": {
-   "entries": 50,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -267,7 +267,7 @@
    "status": "ok"
   },
   "fcl-patent-search": {
-   "entries": 50,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -286,35 +286,37 @@
   },
   "ft-media": {
    "entries": 25,
-   "new": 2,
-   "revised": 1,
+   "new": 0,
+   "revised": 0,
    "status": "ok"
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 30,
-   "revised": 4,
+   "new": 27,
+   "revised": 3,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 89,
+   "entries": 90,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 3,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 4,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -326,7 +328,7 @@
   },
   "gn-ebu": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -360,56 +362,56 @@
   },
   "gn-pressgazette": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-psm": {
    "entries": 100,
-   "new": 4,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-upc": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-wipr": {
    "entries": 100,
-   "new": 3,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "guardian-ip": {
    "entries": 20,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "guardian-media": {
    "entries": 20,
-   "new": 10,
-   "revised": 0,
+   "new": 5,
+   "revised": 5,
    "status": "ok"
   },
   "guardian-tv-industry": {
@@ -426,7 +428,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 7,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -438,27 +440,25 @@
   },
   "ipfray": {
    "entries": 10,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipkat": {
    "entries": 19,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 15,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "jdsupra-ip": {
-   "entries": 50,
-   "new": 15,
-   "revised": 0,
-   "status": "ok"
+   "error": "AttributeError: object has no attribute 'version'",
+   "status": "error"
   },
   "journalism-co-uk": {
    "entries": 15,
@@ -467,20 +467,20 @@
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "kluwer-copyright": {
    "entries": 7,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "kluwer-patent": {
    "entries": 7,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -491,14 +491,14 @@
    "status": "ok"
   },
   "media-leader": {
-   "entries": 10,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "niemanlab": {
    "entries": 30,
-   "new": 20,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -508,7 +508,7 @@
   },
   "oin": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -519,7 +519,7 @@
    "status": "ok"
   },
   "osi": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -537,14 +537,14 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 151,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
    "entries": 10,
-   "new": 7,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -556,7 +556,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 5,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -586,13 +586,13 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 10,
-   "revised": 0,
+   "new": 3,
+   "revised": 1,
    "status": "ok"
   },
   "tvbeurope": {
-   "entries": 20,
-   "new": 5,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -604,25 +604,25 @@
   },
   "variety-bbc": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-business": {
    "entries": 10,
-   "new": 5,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
-   "entries": 20,
-   "new": 18,
+   "entries": 10,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "via-la": {
    "entries": 10,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -640,18 +640,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-16T17:20:17Z",
+ "started_at": "2026-12-17T00:12:17Z",
  "totals": {
-  "dropped": 124,
-  "entries": 3294,
+  "dropped": 111,
+  "entries": 3017,
   "failing": 3,
-  "new": 244,
+  "new": 88,
   "ok": 88,
-  "revised": 7
+  "revised": 9
  }
 }
