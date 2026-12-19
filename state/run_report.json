@@ -101,7 +101,7 @@
    "title": "Year in review: AI patent licensing takes shape as battery and solar disputes intensify"
   }
  ],
- "finished_at": "2026-12-19T12:22:49Z",
+ "finished_at": "2026-12-19T19:09:20Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -129,9 +129,9 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 23,
-   "new": 2,
-   "revised": 0,
+   "entries": 24,
+   "new": 1,
+   "revised": 1,
    "status": "ok"
   },
   "bbc-news-technology": {
@@ -171,7 +171,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 30,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -190,7 +190,7 @@
   },
   "creative-commons": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -220,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -286,13 +286,13 @@
   },
   "ft-media": {
    "entries": 25,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 7,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -303,14 +303,14 @@
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 90,
+   "entries": 89,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -370,13 +370,13 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -387,8 +387,10 @@
    "status": "ok"
   },
   "gn-upc": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-wipr": {
    "entries": 100,
@@ -398,7 +400,7 @@
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -410,7 +412,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -439,19 +441,19 @@
    "status": "ok"
   },
   "ipfray": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipkat": {
    "entries": 19,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 0,
+   "entries": 15,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -543,8 +545,8 @@
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -557,7 +559,7 @@
   "screen-daily": {
    "entries": 5,
    "new": 0,
-   "revised": 0,
+   "revised": 1,
    "status": "ok"
   },
   "sfc": {
@@ -585,8 +587,8 @@
    "status": "ok"
   },
   "thr-business": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -603,7 +605,7 @@
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -616,7 +618,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -627,8 +629,10 @@
    "status": "ok"
   },
   "vlv": {
-   "error": "ReadTimeout: The read operation timed out",
-   "status": "error"
+   "entries": 10,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "wipo-press": {
    "entries": 10,
@@ -638,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-19T12:20:51Z",
+ "started_at": "2026-12-19T19:08:36Z",
  "totals": {
-  "dropped": 225,
-  "entries": 3021,
-  "failing": 4,
-  "new": 20,
-  "ok": 87,
-  "revised": 0
+  "dropped": 229,
+  "entries": 3116,
+  "failing": 2,
+  "new": 11,
+  "ok": 89,
+  "revised": 2
  }
 }
