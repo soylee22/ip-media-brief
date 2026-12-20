@@ -101,7 +101,7 @@
    "title": "Year in review: AI patent licensing takes shape as battery and solar disputes intensify"
   }
  ],
- "finished_at": "2026-12-19T19:09:20Z",
+ "finished_at": "2026-12-20T12:28:18Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -129,14 +129,14 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 24,
+   "entries": 26,
    "new": 1,
    "revised": 1,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -165,14 +165,14 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 7,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 0,
-   "new": 0,
+   "entries": 30,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -189,7 +189,7 @@
    "status": "ok"
   },
   "creative-commons": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -208,7 +208,7 @@
   },
   "deadline-business": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -292,7 +292,7 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 1,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -303,14 +303,14 @@
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 89,
+   "entries": 87,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -341,7 +341,7 @@
   "gn-euipo": {
    "entries": 100,
    "new": 0,
-   "revised": 0,
+   "revised": 1,
    "status": "ok"
   },
   "gn-itv-plc": {
@@ -352,13 +352,13 @@
   },
   "gn-managingip": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-parliament-media": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -370,13 +370,13 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -388,7 +388,7 @@
   },
   "gn-upc": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -401,7 +401,7 @@
   "guardian-bbc": {
    "entries": 20,
    "new": 1,
-   "revised": 0,
+   "revised": 1,
    "status": "ok"
   },
   "guardian-ip": {
@@ -412,7 +412,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -430,7 +430,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -448,12 +448,12 @@
   },
   "ipkat": {
    "entries": 19,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 15,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -499,7 +499,7 @@
    "status": "ok"
   },
   "niemanlab": {
-   "entries": 0,
+   "entries": 30,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -527,8 +527,8 @@
    "status": "ok"
   },
   "patentlyo": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -545,8 +545,8 @@
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -559,7 +559,7 @@
   "screen-daily": {
    "entries": 5,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "sfc": {
@@ -588,7 +588,7 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -605,7 +605,7 @@
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -618,7 +618,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -642,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-19T19:08:36Z",
+ "started_at": "2026-12-20T12:27:34Z",
  "totals": {
-  "dropped": 229,
-  "entries": 3116,
+  "dropped": 228,
+  "entries": 3154,
   "failing": 2,
-  "new": 11,
+  "new": 20,
   "ok": 89,
-  "revised": 2
+  "revised": 3
  }
 }
