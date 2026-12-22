@@ -101,24 +101,26 @@
    "title": "Stability's UK appeal victory leaves AI-copyright risks unresolved"
   }
  ],
- "finished_at": "2026-12-21T21:08:34Z",
+ "finished_at": "2026-12-22T02:43:08Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "advanced-television": {
    "entries": 10,
-   "new": 3,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "avanci": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 5,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "barb": {
    "entries": 0,
@@ -127,32 +129,32 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 18,
-   "new": 3,
-   "revised": 1,
+   "entries": 20,
+   "new": 2,
+   "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 2,
-   "revised": 0,
+   "new": 1,
+   "revised": 1,
    "status": "ok"
   },
   "bbcstudios": {
    "entries": 3,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "broadband-tv-news": {
    "entries": 10,
-   "new": 9,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "c21": {
    "entries": 22,
-   "new": 6,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -181,13 +183,13 @@
    "status": "ok"
   },
   "copyright-alliance": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "creative-commons": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -200,13 +202,13 @@
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "deadline-business": {
    "entries": 12,
-   "new": 4,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -218,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 5,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -253,8 +255,8 @@
    "status": "ok"
   },
   "fcl-copyright": {
-   "entries": 50,
-   "new": 10,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -290,13 +292,13 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 12,
+   "new": 4,
    "revised": 1,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 5,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -308,8 +310,8 @@
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 1,
-   "revised": 0,
+   "new": 2,
+   "revised": 1,
    "status": "ok"
   },
   "gn-campaign-tv": {
@@ -320,7 +322,7 @@
   },
   "gn-copyright-ai-uk": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -338,7 +340,7 @@
   },
   "gn-euipo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -362,13 +364,13 @@
   },
   "gn-pressgazette": {
    "entries": 100,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-psm": {
    "entries": 100,
-   "new": 4,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -380,7 +382,7 @@
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -392,7 +394,7 @@
   },
   "gn-wipr": {
    "entries": 100,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -410,7 +412,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -428,7 +430,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -440,7 +442,7 @@
   },
   "ipfray": {
    "entries": 10,
-   "new": 5,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -457,20 +459,18 @@
    "status": "ok"
   },
   "jdsupra-ip": {
-   "entries": 50,
-   "new": 4,
-   "revised": 0,
-   "status": "ok"
+   "error": "AttributeError: object has no attribute 'version'",
+   "status": "error"
   },
   "journalism-co-uk": {
-   "entries": 0,
+   "entries": 15,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 10,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -499,7 +499,7 @@
    "status": "ok"
   },
   "niemanlab": {
-   "entries": 30,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -527,26 +527,26 @@
    "status": "ok"
   },
   "patentlyo": {
-   "entries": 10,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
-  },
-  "plagiarism-today": {
-   "entries": 10,
-   "new": 2,
-   "revised": 0,
-   "status": "ok"
-  },
-  "podnews": {
    "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
+  "plagiarism-today": {
+   "entries": 0,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
+  },
+  "podnews": {
+   "entries": 151,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
+  },
   "radiotoday": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -558,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -576,8 +576,8 @@
   },
   "streaming-media": {
    "entries": 25,
-   "new": 4,
-   "revised": 1,
+   "new": 0,
+   "revised": 0,
    "status": "ok"
   },
   "technollama": {
@@ -588,19 +588,19 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 6,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "tvbeurope": {
-   "entries": 20,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ukipo": {
    "entries": 100,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -612,13 +612,13 @@
   },
   "variety-business": {
    "entries": 10,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
    "entries": 10,
-   "new": 5,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -629,8 +629,10 @@
    "status": "ok"
   },
   "vlv": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 10,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "wipo-press": {
    "entries": 10,
@@ -640,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-21T21:07:50Z",
+ "started_at": "2026-12-22T02:42:24Z",
  "totals": {
-  "dropped": 249,
-  "entries": 3241,
-  "failing": 3,
-  "new": 124,
-  "ok": 88,
-  "revised": 4
+  "dropped": 229,
+  "entries": 3204,
+  "failing": 2,
+  "new": 20,
+  "ok": 89,
+  "revised": 3
  }
 }
