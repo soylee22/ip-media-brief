@@ -101,18 +101,18 @@
    "title": "Year in review: AI patent licensing takes shape as battery and solar disputes intensify"
   }
  ],
- "finished_at": "2026-12-22T10:23:27Z",
+ "finished_at": "2026-12-22T19:24:56Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "advanced-television": {
    "entries": 10,
-   "new": 5,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -129,14 +129,14 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 20,
-   "new": 0,
-   "revised": 0,
+   "entries": 16,
+   "new": 4,
+   "revised": 1,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -147,26 +147,26 @@
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 0,
-   "new": 0,
+   "entries": 20,
+   "new": 10,
    "revised": 0,
    "status": "ok"
   },
   "c21": {
    "entries": 22,
-   "new": 4,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "channel4-press": {
    "entries": 9,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 0,
-   "new": 0,
+   "entries": 7,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -183,8 +183,8 @@
    "status": "ok"
   },
   "copyright-alliance": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -208,7 +208,7 @@
   },
   "deadline-business": {
    "entries": 12,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -220,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 0,
+   "new": 7,
    "revised": 0,
    "status": "ok"
   },
@@ -286,47 +286,49 @@
   },
   "ft-media": {
    "entries": 25,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 1,
+   "new": 9,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 95,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-copyright-ai-uk": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-ebu": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -344,13 +346,13 @@
   },
   "gn-itv-plc": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "gn-managingip": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -362,13 +364,13 @@
   },
   "gn-pressgazette": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-psm": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -380,7 +382,7 @@
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -392,7 +394,7 @@
   },
   "gn-wipr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -409,8 +411,8 @@
    "status": "ok"
   },
   "guardian-media": {
-   "entries": 13,
-   "new": 7,
+   "entries": 20,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -421,7 +423,7 @@
    "status": "ok"
   },
   "hbbtv": {
-   "entries": 0,
+   "entries": 12,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -433,26 +435,28 @@
    "status": "ok"
   },
   "ipdraughts": {
-   "entries": 4,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipfray": {
    "entries": 10,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "ipkat": {
    "entries": 19,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "error": "response is not an RSS or Atom feed",
-   "status": "error"
+   "entries": 0,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "jdsupra-ip": {
    "error": "AttributeError: object has no attribute 'version'",
@@ -460,13 +464,13 @@
   },
   "journalism-co-uk": {
    "entries": 15,
-   "new": 0,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
   "juve-patent": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -523,26 +527,26 @@
    "status": "ok"
   },
   "patentlyo": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "plagiarism-today": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "podnews": {
    "entries": 151,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -554,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -584,19 +588,19 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 1,
+   "new": 5,
    "revised": 0,
    "status": "ok"
   },
   "tvbeurope": {
    "entries": 20,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ukipo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -608,13 +612,13 @@
   },
   "variety-business": {
    "entries": 10,
-   "new": 0,
-   "revised": 1,
+   "new": 4,
+   "revised": 0,
    "status": "ok"
   },
   "variety-global": {
    "entries": 10,
-   "new": 2,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -638,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 2,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-22T10:22:42Z",
+ "started_at": "2026-12-22T19:24:12Z",
  "totals": {
-  "dropped": 228,
-  "entries": 3116,
-  "failing": 4,
-  "new": 34,
-  "ok": 87,
+  "dropped": 226,
+  "entries": 3299,
+  "failing": 2,
+  "new": 101,
+  "ok": 89,
   "revised": 1
  }
 }
