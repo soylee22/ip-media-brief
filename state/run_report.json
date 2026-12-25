@@ -51,11 +51,6 @@
    "title": "DSIT spending over £25,000 in 2026"
   },
   {
-   "rule": "duplicate of a direct source",
-   "source_id": "gn-sep-frand",
-   "title": "Top 10 patent cases of the year 2026"
-  },
-  {
    "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
    "source_id": "iam",
    "title": "Year in review: Growing caseload and landmark firsts mark UPC's evolution"
@@ -93,6 +88,11 @@
   {
    "rule": "include",
    "source_id": "eff",
+   "title": "Meeting the Moment: A Global Fight for a Free Internet"
+  },
+  {
+   "rule": "include",
+   "source_id": "eff",
    "title": "Meeting the Moment: Standing Up to Online Intimidation"
   },
   {
@@ -101,7 +101,7 @@
    "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-25T10:42:38Z",
+ "finished_at": "2026-12-25T18:46:26Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -129,8 +129,8 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 19,
-   "new": 0,
+   "entries": 21,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -171,7 +171,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 30,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -213,7 +213,7 @@
    "status": "ok"
   },
   "deadline-channel4": {
-   "entries": 0,
+   "entries": 12,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -225,7 +225,7 @@
    "status": "ok"
   },
   "deadline-itv": {
-   "entries": 0,
+   "entries": 12,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -292,7 +292,7 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -310,7 +310,7 @@
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -357,14 +357,12 @@
    "status": "ok"
   },
   "gn-parliament-media": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 429",
+   "status": "error"
   },
   "gn-pressgazette": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -381,10 +379,8 @@
    "status": "ok"
   },
   "gn-ukipo-commentary": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 429",
+   "status": "error"
   },
   "gn-upc": {
    "entries": 100,
@@ -400,7 +396,7 @@
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -412,7 +408,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -430,7 +426,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -441,8 +437,8 @@
    "status": "ok"
   },
   "ipfray": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -454,7 +450,7 @@
   },
   "ipwatchdog": {
    "entries": 15,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -540,13 +536,13 @@
   },
   "podnews": {
    "entries": 151,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -588,7 +584,7 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -618,7 +614,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -647,13 +643,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-25T10:41:54Z",
+ "started_at": "2026-12-25T18:45:42Z",
  "totals": {
   "dropped": 199,
-  "entries": 3126,
-  "failing": 2,
-  "new": 10,
-  "ok": 89,
+  "entries": 2922,
+  "failing": 4,
+  "new": 11,
+  "ok": 87,
   "revised": 0
  }
 }
