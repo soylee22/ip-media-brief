@@ -56,11 +56,6 @@
    "title": "Top 10 patent cases of the year 2026"
   },
   {
-   "rule": "duplicate of a direct source",
-   "source_id": "gn-copyright-ai-uk",
-   "title": "Stability's UK appeal victory leaves AI-copyright risks unresolved"
-  },
-  {
    "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
    "source_id": "iam",
    "title": "Year in review: Growing caseload and landmark firsts mark UPC's evolution"
@@ -99,9 +94,14 @@
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: Standing Up to Online Intimidation"
+  },
+  {
+   "rule": "include",
+   "source_id": "eff",
+   "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-25T01:25:05Z",
+ "finished_at": "2026-12-25T10:42:38Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -153,8 +153,8 @@
    "status": "ok"
   },
   "c21": {
-   "entries": 22,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -171,7 +171,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 0,
+   "entries": 30,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -213,19 +213,19 @@
    "status": "ok"
   },
   "deadline-channel4": {
-   "entries": 12,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "deadline-international": {
    "entries": 12,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "deadline-itv": {
-   "entries": 12,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -292,13 +292,13 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -310,7 +310,7 @@
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 1,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -334,7 +334,7 @@
   },
   "gn-epo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -358,13 +358,13 @@
   },
   "gn-parliament-media": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-pressgazette": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -376,13 +376,13 @@
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -430,7 +430,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -454,7 +454,7 @@
   },
   "ipwatchdog": {
    "entries": 15,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -463,7 +463,7 @@
    "status": "error"
   },
   "journalism-co-uk": {
-   "entries": 15,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -539,8 +539,8 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 0,
-   "new": 0,
+   "entries": 151,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -589,7 +589,7 @@
   "thr-business": {
    "entries": 10,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "tvbeurope": {
@@ -618,7 +618,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -647,13 +647,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-25T01:24:21Z",
+ "started_at": "2026-12-25T10:41:54Z",
  "totals": {
-  "dropped": 203,
-  "entries": 3006,
+  "dropped": 199,
+  "entries": 3126,
   "failing": 2,
   "new": 10,
   "ok": 89,
-  "revised": 1
+  "revised": 0
  }
 }
