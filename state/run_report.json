@@ -76,11 +76,6 @@
    "title": "Year in review: National security concerns reshape global trade secret enforcement"
   },
   {
-   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
-   "source_id": "iam",
-   "title": "Year in review: China sharpens its approach to global SEP disputes"
-  },
-  {
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: A Global Fight for a Free Internet"
@@ -99,9 +94,14 @@
    "rule": "include",
    "source_id": "eff",
    "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23"
+  },
+  {
+   "rule": "include",
+   "source_id": "eff",
+   "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional"
   }
  ],
- "finished_at": "2026-12-26T01:15:59Z",
+ "finished_at": "2026-12-26T10:10:38Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -130,13 +130,13 @@
   },
   "bbc-news-entertainment": {
    "entries": 22,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -165,8 +165,8 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 7,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -196,7 +196,7 @@
   },
   "dcms": {
    "entries": 99,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -292,8 +292,8 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 3,
-   "revised": 1,
+   "new": 4,
+   "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
@@ -303,7 +303,7 @@
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 94,
+   "entries": 95,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -334,13 +334,13 @@
   },
   "gn-epo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-euipo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -430,7 +430,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 20,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -605,19 +605,19 @@
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-business": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -647,13 +647,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-26T01:15:15Z",
+ "started_at": "2026-12-26T10:09:54Z",
  "totals": {
-  "dropped": 195,
-  "entries": 2973,
+  "dropped": 192,
+  "entries": 2937,
   "failing": 2,
-  "new": 31,
+  "new": 6,
   "ok": 89,
-  "revised": 1
+  "revised": 0
  }
 }
