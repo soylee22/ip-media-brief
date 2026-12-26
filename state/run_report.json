@@ -76,6 +76,16 @@
    "title": "Year in review: National security concerns reshape global trade secret enforcement"
   },
   {
+   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
+   "source_id": "ipwatchdog",
+   "title": "Year in Review: Key Patent Cases of 2026 and Implications for Practice"
+  },
+  {
+   "rule": "include",
+   "source_id": "eff",
+   "title": "Meeting the Moment: Reclaiming Control of Your Data"
+  },
+  {
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: A Global Fight for a Free Internet"
@@ -89,19 +99,9 @@
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
-  },
-  {
-   "rule": "include",
-   "source_id": "eff",
-   "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23"
-  },
-  {
-   "rule": "include",
-   "source_id": "eff",
-   "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional"
   }
  ],
- "finished_at": "2026-12-26T10:10:38Z",
+ "finished_at": "2026-12-26T17:43:22Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -111,13 +111,13 @@
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "avanci": {
-   "entries": 0,
+   "entries": 5,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -129,8 +129,8 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 22,
-   "new": 0,
+   "entries": 24,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -165,13 +165,13 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 0,
+   "entries": 7,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 30,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -220,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -286,19 +286,19 @@
   },
   "ft-media": {
    "entries": 25,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 1,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -370,7 +370,7 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -412,7 +412,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -448,13 +448,13 @@
   },
   "ipkat": {
    "entries": 19,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 0,
-   "new": 0,
+   "entries": 15,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -545,8 +545,8 @@
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -558,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -605,20 +605,20 @@
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-business": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -642,17 +642,17 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-26T10:09:54Z",
+ "started_at": "2026-12-26T17:42:37Z",
  "totals": {
-  "dropped": 192,
-  "entries": 2937,
+  "dropped": 194,
+  "entries": 2986,
   "failing": 2,
-  "new": 6,
+  "new": 20,
   "ok": 89,
   "revised": 0
  }
