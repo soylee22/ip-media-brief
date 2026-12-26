@@ -101,7 +101,7 @@
    "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-26T17:43:22Z",
+ "finished_at": "2026-12-26T21:57:32Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -111,8 +111,8 @@
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 10,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -130,7 +130,7 @@
   },
   "bbc-news-entertainment": {
    "entries": 24,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -189,7 +189,7 @@
    "status": "ok"
   },
   "creative-commons": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -286,7 +286,7 @@
   },
   "ft-media": {
    "entries": 25,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -298,19 +298,19 @@
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 3,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 95,
+   "entries": 97,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -334,7 +334,7 @@
   },
   "gn-epo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -411,8 +411,8 @@
    "status": "ok"
   },
   "guardian-media": {
-   "entries": 20,
-   "new": 4,
+   "entries": 13,
+   "new": 6,
    "revised": 0,
    "status": "ok"
   },
@@ -448,13 +448,13 @@
   },
   "ipkat": {
    "entries": 19,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
    "entries": 15,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -545,8 +545,8 @@
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -558,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -618,8 +618,8 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 2,
-   "revised": 0,
+   "new": 0,
+   "revised": 1,
    "status": "ok"
   },
   "via-la": {
@@ -642,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-26T17:42:37Z",
+ "started_at": "2026-12-26T21:56:47Z",
  "totals": {
-  "dropped": 194,
-  "entries": 2986,
+  "dropped": 195,
+  "entries": 2971,
   "failing": 2,
-  "new": 20,
+  "new": 10,
   "ok": 89,
-  "revised": 0
+  "revised": 1
  }
 }
