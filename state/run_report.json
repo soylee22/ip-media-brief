@@ -51,11 +51,6 @@
    "title": "DSIT spending over £25,000 in 2026"
   },
   {
-   "rule": "duplicate of a direct source",
-   "source_id": "gn-sep-frand",
-   "title": "Top 10 patent cases of the year 2026"
-  },
-  {
    "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
    "source_id": "iam",
    "title": "Year in review: Growing caseload and landmark firsts mark UPC's evolution"
@@ -83,6 +78,11 @@
   {
    "rule": "include",
    "source_id": "eff",
+   "title": "Meeting the Moment: Building a Future Without Mass Surveillance"
+  },
+  {
+   "rule": "include",
+   "source_id": "eff",
    "title": "Meeting the Moment: Reclaiming Control of Your Data"
   },
   {
@@ -101,7 +101,7 @@
    "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-27T05:53:55Z",
+ "finished_at": "2026-12-27T13:28:22Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -111,14 +111,16 @@
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "avanci": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 5,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "barb": {
    "entries": 0,
@@ -127,8 +129,8 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 24,
-   "new": 0,
+   "entries": 25,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -290,7 +292,7 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -380,7 +382,7 @@
   },
   "gn-ukipo-commentary": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -457,10 +459,8 @@
    "status": "ok"
   },
   "jdsupra-ip": {
-   "entries": 50,
-   "new": 15,
-   "revised": 0,
-   "status": "ok"
+   "error": "AttributeError: object has no attribute 'version'",
+   "status": "error"
   },
   "journalism-co-uk": {
    "entries": 0,
@@ -527,7 +527,7 @@
    "status": "ok"
   },
   "patentlyo": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -545,8 +545,8 @@
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -558,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -629,8 +629,10 @@
    "status": "ok"
   },
   "vlv": {
-   "error": "HTTP 415",
-   "status": "error"
+   "entries": 10,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "wipo-press": {
    "entries": 10,
@@ -645,13 +647,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-27T05:53:12Z",
+ "started_at": "2026-12-27T13:27:38Z",
  "totals": {
-  "dropped": 218,
-  "entries": 3043,
-  "failing": 3,
-  "new": 17,
-  "ok": 88,
+  "dropped": 196,
+  "entries": 3019,
+  "failing": 2,
+  "new": 8,
+  "ok": 89,
   "revised": 0
  }
 }
