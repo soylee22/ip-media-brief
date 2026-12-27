@@ -101,7 +101,7 @@
    "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-26T21:57:32Z",
+ "finished_at": "2026-12-27T05:53:55Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -117,10 +117,8 @@
    "status": "ok"
   },
   "avanci": {
-   "entries": 5,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "barb": {
    "entries": 0,
@@ -171,7 +169,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 0,
+   "entries": 30,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -189,7 +187,7 @@
    "status": "ok"
   },
   "creative-commons": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -220,7 +218,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -310,7 +308,7 @@
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -334,7 +332,7 @@
   },
   "gn-epo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -411,8 +409,8 @@
    "status": "ok"
   },
   "guardian-media": {
-   "entries": 13,
-   "new": 6,
+   "entries": 20,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -459,8 +457,10 @@
    "status": "ok"
   },
   "jdsupra-ip": {
-   "error": "AttributeError: object has no attribute 'version'",
-   "status": "error"
+   "entries": 50,
+   "new": 15,
+   "revised": 0,
+   "status": "ok"
   },
   "journalism-co-uk": {
    "entries": 0,
@@ -527,7 +527,7 @@
    "status": "ok"
   },
   "patentlyo": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -619,7 +619,7 @@
   "variety-global": {
    "entries": 10,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "via-la": {
@@ -629,10 +629,8 @@
    "status": "ok"
   },
   "vlv": {
-   "entries": 10,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "wipo-press": {
    "entries": 10,
@@ -647,13 +645,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-26T21:56:47Z",
+ "started_at": "2026-12-27T05:53:12Z",
  "totals": {
-  "dropped": 195,
-  "entries": 2971,
-  "failing": 2,
-  "new": 10,
-  "ok": 89,
-  "revised": 1
+  "dropped": 218,
+  "entries": 3043,
+  "failing": 3,
+  "new": 17,
+  "ok": 88,
+  "revised": 0
  }
 }
