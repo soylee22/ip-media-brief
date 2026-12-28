@@ -76,6 +76,11 @@
    "title": "Year in review: National security concerns reshape global trade secret enforcement"
   },
   {
+   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
+   "source_id": "ipwatchdog",
+   "title": "Year in Review: Key Patent Cases of 2026 and Implications for Practice"
+  },
+  {
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: Building a Future Without Mass Surveillance"
@@ -94,14 +99,9 @@
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: Standing Up to Online Intimidation"
-  },
-  {
-   "rule": "include",
-   "source_id": "eff",
-   "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-28T01:16:14Z",
+ "finished_at": "2026-12-28T11:42:07Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -117,7 +117,7 @@
    "status": "ok"
   },
   "avanci": {
-   "entries": 0,
+   "entries": 5,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -136,7 +136,7 @@
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -147,8 +147,8 @@
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -202,7 +202,7 @@
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -213,7 +213,7 @@
    "status": "ok"
   },
   "deadline-channel4": {
-   "entries": 12,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -225,7 +225,7 @@
    "status": "ok"
   },
   "deadline-itv": {
-   "entries": 12,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -250,7 +250,7 @@
   },
   "enders": {
    "entries": 2,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -291,8 +291,10 @@
    "status": "ok"
   },
   "gn-bbc-charter": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 2,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
@@ -301,20 +303,18 @@
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 96,
+   "entries": 95,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 429",
+   "status": "error"
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -361,8 +361,10 @@
    "status": "ok"
   },
   "gn-pressgazette": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-psm": {
    "entries": 100,
@@ -426,19 +428,19 @@
   },
   "iam": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "ipdraughts": {
-   "entries": 4,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipfray": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -449,7 +451,7 @@
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 0,
+   "entries": 15,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -465,7 +467,7 @@
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -535,8 +537,8 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 0,
-   "new": 0,
+   "entries": 151,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -577,8 +579,8 @@
    "status": "ok"
   },
   "technollama": {
-   "entries": 8,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -614,7 +616,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -638,18 +640,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-28T01:15:31Z",
+ "started_at": "2026-12-28T11:41:24Z",
  "totals": {
-  "dropped": 189,
-  "entries": 2753,
-  "failing": 4,
-  "new": 7,
-  "ok": 87,
+  "dropped": 197,
+  "entries": 3017,
+  "failing": 3,
+  "new": 12,
+  "ok": 88,
   "revised": 0
  }
 }
