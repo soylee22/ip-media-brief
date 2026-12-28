@@ -51,6 +51,11 @@
    "title": "DSIT spending over £25,000 in 2026"
   },
   {
+   "rule": "duplicate of a direct source",
+   "source_id": "gn-sep-frand",
+   "title": "Top 10 patent cases of the year 2026"
+  },
+  {
    "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
    "source_id": "iam",
    "title": "Year in review: Growing caseload and landmark firsts mark UPC's evolution"
@@ -69,11 +74,6 @@
    "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
    "source_id": "iam",
    "title": "Year in review: National security concerns reshape global trade secret enforcement"
-  },
-  {
-   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
-   "source_id": "ipwatchdog",
-   "title": "Year in Review: Key Patent Cases of 2026 and Implications for Practice"
   },
   {
    "rule": "include",
@@ -101,7 +101,7 @@
    "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-27T19:51:34Z",
+ "finished_at": "2026-12-28T01:16:14Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -117,7 +117,7 @@
    "status": "ok"
   },
   "avanci": {
-   "entries": 5,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -130,13 +130,13 @@
   },
   "bbc-news-entertainment": {
    "entries": 20,
-   "new": 4,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
    "entries": 21,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -147,7 +147,7 @@
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -220,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -249,8 +249,8 @@
    "status": "ok"
   },
   "enders": {
-   "entries": 0,
-   "new": 0,
+   "entries": 2,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -291,10 +291,8 @@
    "status": "ok"
   },
   "gn-bbc-charter": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 429",
+   "status": "error"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
@@ -310,13 +308,13 @@
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-campaign-tv": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -333,8 +331,10 @@
    "status": "ok"
   },
   "gn-epo": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 1,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-euipo": {
    "entries": 100,
@@ -361,10 +361,8 @@
    "status": "ok"
   },
   "gn-pressgazette": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 429",
+   "status": "error"
   },
   "gn-psm": {
    "entries": 100,
@@ -385,8 +383,10 @@
    "status": "ok"
   },
   "gn-upc": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-wipr": {
    "entries": 100,
@@ -408,7 +408,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 5,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -449,8 +449,8 @@
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 15,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -459,7 +459,7 @@
    "status": "error"
   },
   "journalism-co-uk": {
-   "entries": 15,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -577,8 +577,8 @@
    "status": "ok"
   },
   "technollama": {
-   "entries": 0,
-   "new": 0,
+   "entries": 8,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -608,14 +608,14 @@
   },
   "variety-business": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
    "entries": 10,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "via-la": {
@@ -643,13 +643,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-27T19:50:50Z",
+ "started_at": "2026-12-28T01:15:31Z",
  "totals": {
-  "dropped": 194,
-  "entries": 2788,
+  "dropped": 189,
+  "entries": 2753,
   "failing": 4,
-  "new": 16,
+  "new": 7,
   "ok": 87,
-  "revised": 1
+  "revised": 0
  }
 }

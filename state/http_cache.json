@@ -33,7 +33,7 @@
  },
  "https://chinaipr.com/feed/": {
   "etag": null,
-  "last_modified": "Sat, 26 Dec 2026 01:00:50 GMT"
+  "last_modified": "Sat, 26 Dec 2026 01:06:41 GMT"
  },
  "https://copyrightalliance.org/feed/": {
   "etag": "W/\"e6e4495f221ca6300601a331be483c23\"",
@@ -44,24 +44,24 @@
   "last_modified": "Sat, 26 Dec 2026 18:13:01 GMT"
  },
  "https://deadline.com/tag/bbc/feed/": {
-  "etag": "W/\"a02fe758f6ce26cf76cdb5f7d4a3e53e\"",
-  "last_modified": "Sun, 27 Dec 2026 19:24:38 GMT"
+  "etag": "W/\"cbca9ebcb8a29427b907f927704d8d44\"",
+  "last_modified": "Sun, 27 Dec 2026 07:34:04 GMT"
  },
  "https://deadline.com/tag/channel-4/feed/": {
-  "etag": "W/\"a02fe758f6ce26cf76cdb5f7d4a3e53e\"",
-  "last_modified": "Sun, 27 Dec 2026 19:24:38 GMT"
+  "etag": "W/\"bd7931928e79a55642feba59ad3386c3\"",
+  "last_modified": "Sun, 27 Dec 2026 22:22:45 GMT"
  },
  "https://deadline.com/tag/itv/feed/": {
-  "etag": "W/\"a02fe758f6ce26cf76cdb5f7d4a3e53e\"",
-  "last_modified": "Sun, 27 Dec 2026 19:24:38 GMT"
+  "etag": "W/\"bd7931928e79a55642feba59ad3386c3\"",
+  "last_modified": "Sun, 27 Dec 2026 22:22:45 GMT"
  },
  "https://deadline.com/v/business/feed/": {
-  "etag": "W/\"a02fe758f6ce26cf76cdb5f7d4a3e53e\"",
-  "last_modified": "Sun, 27 Dec 2026 19:24:38 GMT"
+  "etag": "W/\"bd7931928e79a55642feba59ad3386c3\"",
+  "last_modified": "Sun, 27 Dec 2026 22:22:45 GMT"
  },
  "https://deadline.com/v/international/feed/": {
-  "etag": "W/\"a02fe758f6ce26cf76cdb5f7d4a3e53e\"",
-  "last_modified": "Sun, 27 Dec 2026 19:24:38 GMT"
+  "etag": "W/\"bd7931928e79a55642feba59ad3386c3\"",
+  "last_modified": "Sun, 27 Dec 2026 22:22:45 GMT"
  },
  "https://dvb.org/feed/": {
   "etag": "W/\"15dcb7f12beeb758760c2c90b1f67bb9\"",
@@ -69,7 +69,7 @@
  },
  "https://ipdraughts.wordpress.com/feed/": {
   "etag": null,
-  "last_modified": "Tue, 17 Nov 2026 14:49:36 GMT"
+  "last_modified": "Tue, 17 Nov 2026 14:46:32 GMT"
  },
  "https://ipfray.com/feed/": {
   "etag": null,
@@ -77,31 +77,31 @@
  },
  "https://ipkitten.blogspot.com/feeds/posts/default": {
   "etag": null,
-  "last_modified": "Sun, 27 Dec 2026 11:52:47 GMT"
+  "last_modified": "Sun, 27 Dec 2026 23:00:28 GMT"
  },
  "https://ipkitten.blogspot.com/feeds/posts/default?max-results=150&start-index=1": {
   "etag": "W/\"7470bee1280d829d1d86f7ed194a7d64c184db8fff623789c6bc4a24cea0557e\"",
   "last_modified": "Tue, 24 Nov 2026 19:23:03 GMT"
  },
  "https://ipwatchdog.com/feed/": {
-  "etag": "W/\"76d04f44d9d8e6031d2bad4b708bb6ff\"",
-  "last_modified": "Wed, 23 Dec 2026 18:18:18 GMT"
+  "etag": "W/\"fe2f25cb911f5fd50eefc050b0c0d345\"",
+  "last_modified": "Sun, 27 Dec 2026 17:15:29 GMT"
  },
  "https://legalblogs.wolterskluwer.com/copyright-blog/rss.xml": {
   "etag": null,
-  "last_modified": "Sun, 27 Dec 2026 19:50:53 GMT"
+  "last_modified": "Mon, 28 Dec 2026 00:06:42 GMT"
  },
  "https://legalblogs.wolterskluwer.com/patent-blog/rss.xml": {
   "etag": null,
-  "last_modified": "Sun, 27 Dec 2026 19:50:51 GMT"
+  "last_modified": "Mon, 28 Dec 2026 00:06:37 GMT"
  },
  "https://legalblogs.wolterskluwer.com/trademark-blog/rss.xml": {
   "etag": null,
-  "last_modified": "Sun, 27 Dec 2026 19:50:56 GMT"
+  "last_modified": "Mon, 28 Dec 2026 01:15:36 GMT"
  },
  "https://openinventionnetwork.com/feed/": {
-  "etag": "W/\"3cbab8ea0853908db7a7a059221ff2de\"",
-  "last_modified": "Wed, 23 Dec 2026 03:23:21 GMT"
+  "etag": "W/\"3fec8b87401151e37fcd7fac991a6e34\"",
+  "last_modified": "Mon, 28 Dec 2026 00:01:17 GMT"
  },
  "https://opensource.org/feed": {
   "etag": "W/\"2ceeab315d6f1d9612b9ad87fa4cc260\"",
@@ -136,16 +136,16 @@
   "last_modified": "Thu, 24 Dec 2026 06:00:00 GMT"
  },
  "https://variety.com/c/global/feed/": {
-  "etag": "W/\"c34c45e6d8f4c08268ce8a2a9c2eeb19\"",
-  "last_modified": "Sun, 27 Dec 2026 18:40:17 GMT"
+  "etag": "W/\"3b438ce74a135107c755e63e29d84aa1\"",
+  "last_modified": "Sun, 27 Dec 2026 22:04:16 GMT"
  },
  "https://variety.com/t/bbc/feed/": {
-  "etag": "W/\"c34c45e6d8f4c08268ce8a2a9c2eeb19\"",
-  "last_modified": "Sun, 27 Dec 2026 18:40:17 GMT"
+  "etag": "W/\"45a3a6b52fbefed3a2b1ebb658330867\"",
+  "last_modified": "Sun, 27 Dec 2026 12:27:15 GMT"
  },
  "https://variety.com/v/biz/feed/": {
-  "etag": "W/\"c34c45e6d8f4c08268ce8a2a9c2eeb19\"",
-  "last_modified": "Sun, 27 Dec 2026 18:40:17 GMT"
+  "etag": "W/\"16f695cb3c7964cf9ce5840b9ac24920\"",
+  "last_modified": "Mon, 28 Dec 2026 00:39:44 GMT"
  },
  "https://vlv.org.uk/feed/": {
   "etag": "\"5215614aa67a2b976ac9d3b120a495df-gzip\"",
@@ -172,11 +172,11 @@
   "last_modified": "Sun, 27 Dec 2026 08:17:09 GMT"
  },
  "https://www.eff.org/rss/updates.xml": {
-  "etag": "\"1798399338-0\"",
-  "last_modified": "Sun, 27 Dec 2026 19:22:18 GMT"
+  "etag": "\"1798416031-0\"",
+  "last_modified": "Mon, 28 Dec 2026 00:00:31 GMT"
  },
  "https://www.ft.com/media?format=rss": {
-  "etag": "W/\"3071-82qt5W0LDrcNSBcMdAWU0a68z48\"",
+  "etag": "W/\"3071-f20Xw5WZd0YRaGBTw7d6v7LiMLU\"",
   "last_modified": null
  },
  "https://www.hbbtv.org/feed/": {
@@ -184,8 +184,8 @@
   "last_modified": "Tue, 22 Dec 2026 11:10:07 GMT"
  },
  "https://www.hollywoodreporter.com/c/business/feed/": {
-  "etag": "W/\"e97ccc7d3fa03f0157f8e5b17683fd96\"",
-  "last_modified": "Sun, 27 Dec 2026 19:44:10 GMT"
+  "etag": "W/\"d4130c3d999c01e7f76eac1e4da97207\"",
+  "last_modified": "Sun, 27 Dec 2026 22:53:04 GMT"
  },
  "https://www.journalism.co.uk/rss": {
   "etag": "W/\"902d-0RRnErKUep5XM2OoeoyygcfAlkE\"",
@@ -205,22 +205,22 @@
  },
  "https://www.technollama.co.uk/feed": {
   "etag": null,
-  "last_modified": "Fri, 18 Dec 2026 14:34:16 GMT"
+  "last_modified": "Mon, 28 Dec 2026 00:49:46 GMT"
  },
  "https://www.theguardian.com/law/intellectual-property/rss": {
-  "etag": "W/\"hash8012788818814714955\"",
+  "etag": "W/\"hash-3935806252094002611\"",
   "last_modified": null
  },
  "https://www.theguardian.com/media/bbc/rss": {
-  "etag": "W/\"hash7975380410203611814\"",
+  "etag": "W/\"hash-6211514376443048864\"",
   "last_modified": null
  },
  "https://www.theguardian.com/media/rss": {
-  "etag": "W/\"hash2032004390726717761\"",
+  "etag": "W/\"hash3117017474679428349\"",
   "last_modified": null
  },
  "https://www.theguardian.com/media/television/rss": {
-  "etag": "W/\"hash7531479153141940340\"",
+  "etag": "W/\"hash-6472869924337490294\"",
   "last_modified": null
  },
  "https://www.tvbeurope.com/feed": {
@@ -229,6 +229,6 @@
  },
  "https://www.wipo.int/pressroom/en/rss.xml": {
   "etag": null,
-  "last_modified": "Sun, 27 Dec 2026 19:50:55 GMT"
+  "last_modified": "Mon, 28 Dec 2026 01:15:35 GMT"
  }
 }
