@@ -71,11 +71,6 @@
    "title": "Year in review: National security concerns reshape global trade secret enforcement"
   },
   {
-   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
-   "source_id": "ipwatchdog",
-   "title": "Year in Review: Key Patent Cases of 2026 and Implications for Practice"
-  },
-  {
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us"
@@ -99,13 +94,18 @@
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: Standing Up to Online Intimidation"
+  },
+  {
+   "rule": "include",
+   "source_id": "eff",
+   "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
   }
  ],
- "finished_at": "2026-12-28T22:34:50Z",
+ "finished_at": "2026-12-29T07:17:24Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -117,10 +117,8 @@
    "status": "ok"
   },
   "avanci": {
-   "entries": 0,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "barb": {
    "entries": 0,
@@ -129,8 +127,8 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 20,
-   "new": 0,
+   "entries": 18,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -165,7 +163,7 @@
    "status": "ok"
   },
   "chinaipr": {
-   "entries": 0,
+   "entries": 7,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -208,7 +206,7 @@
   },
   "deadline-business": {
    "entries": 12,
-   "new": 3,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -220,7 +218,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -292,25 +290,25 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 1,
-   "revised": 1,
+   "new": 0,
+   "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 1,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-rd": {
-   "entries": 98,
+   "entries": 97,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -334,7 +332,7 @@
   },
   "gn-epo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -371,7 +369,7 @@
   "gn-psm": {
    "entries": 100,
    "new": 0,
-   "revised": 0,
+   "revised": 1,
    "status": "ok"
   },
   "gn-sep-frand": {
@@ -412,7 +410,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -436,13 +434,13 @@
   },
   "ipdraughts": {
    "entries": 4,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipfray": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -453,14 +451,16 @@
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 15,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "jdsupra-ip": {
-   "error": "AttributeError: object has no attribute 'version'",
-   "status": "error"
+   "entries": 50,
+   "new": 4,
+   "revised": 0,
+   "status": "ok"
   },
   "journalism-co-uk": {
    "entries": 0,
@@ -527,8 +527,8 @@
    "status": "ok"
   },
   "patentlyo": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -558,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -581,14 +581,14 @@
    "status": "ok"
   },
   "technollama": {
-   "entries": 8,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "thr-business": {
    "entries": 10,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -618,8 +618,8 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 3,
-   "revised": 1,
+   "new": 1,
+   "revised": 0,
    "status": "ok"
   },
   "via-la": {
@@ -629,10 +629,8 @@
    "status": "ok"
   },
   "vlv": {
-   "entries": 10,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "wipo-press": {
    "entries": 10,
@@ -647,13 +645,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-28T22:34:04Z",
+ "started_at": "2026-12-29T07:16:40Z",
  "totals": {
-  "dropped": 189,
-  "entries": 3023,
-  "failing": 2,
-  "new": 28,
-  "ok": 89,
-  "revised": 2
+  "dropped": 218,
+  "entries": 3014,
+  "failing": 3,
+  "new": 16,
+  "ok": 88,
+  "revised": 1
  }
 }
