@@ -3,6 +3,11 @@
   {
    "rule": "include",
    "source_id": "dsit-ip",
+   "title": "Home Office: 101 Natural Language Switchboard"
+  },
+  {
+   "rule": "include",
+   "source_id": "dsit-ip",
    "title": "Cyber Resilience Pledge - list of signatories"
   },
   {
@@ -42,11 +47,6 @@
   },
   {
    "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
-   "source_id": "gn-sep-frand",
-   "title": "Year in review: Eight reasons 2026 was pivotal for FRAND/SEP strategies in Europe"
-  },
-  {
-   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
    "source_id": "iam",
    "title": "Year in review: Eight reasons 2026 was pivotal for FRAND/SEP strategies in Europe"
   },
@@ -66,9 +66,9 @@
    "title": "Year in review: AI patent licensing takes shape as battery and solar disputes intensify"
   },
   {
-   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
-   "source_id": "iam",
-   "title": "Year in review: National security concerns reshape global trade secret enforcement"
+   "rule": "include",
+   "source_id": "eff",
+   "title": "Meeting the Moment and Building the Future in 2027"
   },
   {
    "rule": "include",
@@ -101,7 +101,7 @@
    "title": "Meeting the Moment: A Global Fight for a Free Internet"
   }
  ],
- "finished_at": "2026-12-30T06:40:02Z",
+ "finished_at": "2026-12-30T17:15:47Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -111,16 +111,14 @@
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "avanci": {
-   "entries": 5,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "barb": {
    "entries": 0,
@@ -129,8 +127,8 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 19,
-   "new": 0,
+   "entries": 26,
+   "new": 12,
    "revised": 0,
    "status": "ok"
   },
@@ -147,8 +145,8 @@
    "status": "ok"
   },
   "broadband-tv-news": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -171,7 +169,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 0,
+   "entries": 30,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -202,14 +200,14 @@
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "deadline-business": {
    "entries": 12,
-   "new": 2,
-   "revised": 0,
+   "new": 1,
+   "revised": 1,
    "status": "ok"
   },
   "deadline-channel4": {
@@ -220,12 +218,12 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "deadline-itv": {
-   "entries": 0,
+   "entries": 12,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -286,117 +284,81 @@
   },
   "ft-media": {
    "entries": 25,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-charter": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-bbc-mediacentre": {
-   "entries": 100,
-   "new": 2,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-bbc-rd": {
-   "entries": 99,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-broadcast": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-campaign-tv": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-copyright-ai-uk": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-ebu": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-epo": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-euipo": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-itv-plc": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-managingip": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-parliament-media": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-pressgazette": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-psm": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 429",
+   "status": "error"
   },
   "gn-sep-frand": {
-   "entries": 100,
-   "new": 1,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-ukipo-commentary": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-upc": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "gn-wipr": {
-   "entries": 100,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 503",
+   "status": "error"
   },
   "guardian-bbc": {
    "entries": 20,
@@ -412,7 +374,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -430,7 +392,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -459,18 +421,20 @@
    "status": "ok"
   },
   "jdsupra-ip": {
-   "error": "AttributeError: object has no attribute 'version'",
-   "status": "error"
+   "entries": 50,
+   "new": 6,
+   "revised": 0,
+   "status": "ok"
   },
   "journalism-co-uk": {
-   "entries": 0,
-   "new": 0,
+   "entries": 15,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 0,
-   "new": 0,
+   "entries": 10,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -539,8 +503,8 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 0,
-   "new": 0,
+   "entries": 151,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -557,14 +521,14 @@
    "status": "ok"
   },
   "screen-daily": {
-   "entries": 4,
-   "new": 0,
+   "entries": 5,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
   "sfc": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -588,7 +552,7 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -600,25 +564,25 @@
   },
   "ukipo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-business": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
    "entries": 10,
-   "new": 0,
+   "new": 6,
    "revised": 0,
    "status": "ok"
   },
@@ -629,10 +593,8 @@
    "status": "ok"
   },
   "vlv": {
-   "entries": 10,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "wipo-press": {
    "entries": 10,
@@ -642,18 +604,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2026-12-30T06:39:18Z",
+ "started_at": "2026-12-30T17:04:48Z",
  "totals": {
-  "dropped": 175,
-  "entries": 2933,
-  "failing": 2,
-  "new": 11,
-  "ok": 89,
-  "revised": 0
+  "dropped": 95,
+  "entries": 1425,
+  "failing": 21,
+  "new": 44,
+  "ok": 70,
+  "revised": 1
  }
 }
