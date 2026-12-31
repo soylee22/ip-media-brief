@@ -101,23 +101,23 @@
    "title": "Meeting the Moment: Reclaiming Control of Your Data"
   }
  ],
- "finished_at": "2026-12-31T17:17:25Z",
+ "finished_at": "2026-12-31T23:41:00Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "advanced-television": {
-   "entries": 10,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "avanci": {
-   "entries": 5,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -130,8 +130,8 @@
   },
   "bbc-news-entertainment": {
    "entries": 27,
-   "new": 2,
-   "revised": 1,
+   "new": 0,
+   "revised": 0,
    "status": "ok"
   },
   "bbc-news-technology": {
@@ -171,7 +171,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 30,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -183,7 +183,7 @@
    "status": "ok"
   },
   "copyright-alliance": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -202,13 +202,13 @@
   },
   "deadline-bbc": {
    "entries": 12,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "deadline-business": {
    "entries": 12,
-   "new": 0,
+   "new": 4,
    "revised": 0,
    "status": "ok"
   },
@@ -220,8 +220,8 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 3,
-   "revised": 0,
+   "new": 0,
+   "revised": 1,
    "status": "ok"
   },
   "deadline-itv": {
@@ -287,16 +287,18 @@
   "ft-media": {
    "entries": 25,
    "new": 0,
-   "revised": 0,
+   "revised": 1,
    "status": "ok"
   },
   "gn-bbc-charter": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 7,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -368,7 +370,7 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -410,8 +412,8 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 5,
-   "revised": 0,
+   "new": 0,
+   "revised": 1,
    "status": "ok"
   },
   "guardian-tv-industry": {
@@ -439,20 +441,20 @@
    "status": "ok"
   },
   "ipfray": {
-   "entries": 10,
-   "new": 2,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipkat": {
    "entries": 20,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "ipwatchdog": {
    "entries": 15,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -467,8 +469,8 @@
    "status": "ok"
   },
   "juve-patent": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -526,7 +528,7 @@
   },
   "patentlyo": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -537,14 +539,14 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 151,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
    "entries": 10,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -556,7 +558,7 @@
   },
   "screen-daily": {
    "entries": 5,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -586,7 +588,7 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 0,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -610,13 +612,13 @@
   },
   "variety-business": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "variety-global": {
-   "entries": 20,
-   "new": 6,
+   "entries": 10,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -645,13 +647,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-31T17:16:42Z",
+ "started_at": "2026-12-31T23:40:16Z",
  "totals": {
-  "dropped": 168,
-  "entries": 3136,
-  "failing": 3,
-  "new": 28,
-  "ok": 88,
-  "revised": 1
+  "dropped": 160,
+  "entries": 2990,
+  "failing": 2,
+  "new": 19,
+  "ok": 89,
+  "revised": 3
  }
 }
