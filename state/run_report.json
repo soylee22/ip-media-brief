@@ -32,6 +32,11 @@
   },
   {
    "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
+   "source_id": "gn-sep-frand",
+   "title": "Year in review: Eight reasons 2026 was pivotal for FRAND/SEP strategies in Europe"
+  },
+  {
+   "rule": "(?i)\\breview:\\s|\\breview\\s\\W",
    "source_id": "iam",
    "title": "Year in review: Eight reasons 2026 was pivotal for FRAND/SEP strategies in Europe"
   },
@@ -94,14 +99,9 @@
    "rule": "include",
    "source_id": "eff",
    "title": "Meeting the Moment: A Secure Internet Is a Free Internet"
-  },
-  {
-   "rule": "include",
-   "source_id": "eff",
-   "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23"
   }
  ],
- "finished_at": "2027-01-01T17:32:35Z",
+ "finished_at": "2027-01-01T23:47:44Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -123,12 +123,14 @@
    "status": "ok"
   },
   "barb": {
-   "error": "HTTP 502",
-   "status": "error"
+   "entries": 0,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "bbc-news-entertainment": {
    "entries": 25,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -169,7 +171,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 30,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -187,7 +189,7 @@
    "status": "ok"
   },
   "creative-commons": {
-   "entries": 0,
+   "entries": 10,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -218,7 +220,7 @@
   },
   "deadline-international": {
    "entries": 12,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -290,13 +292,13 @@
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 2,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -308,7 +310,7 @@
   },
   "gn-broadcast": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -319,8 +321,10 @@
    "status": "ok"
   },
   "gn-copyright-ai-uk": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-ebu": {
    "entries": 100,
@@ -366,13 +370,15 @@
   },
   "gn-psm": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-sep-frand": {
-   "error": "HTTP 429",
-   "status": "error"
+   "entries": 100,
+   "new": 0,
+   "revised": 0,
+   "status": "ok"
   },
   "gn-ukipo-commentary": {
    "entries": 100,
@@ -382,7 +388,7 @@
   },
   "gn-upc": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -406,7 +412,7 @@
   },
   "guardian-media": {
    "entries": 20,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -424,7 +430,7 @@
   },
   "iam": {
    "entries": 100,
-   "new": 1,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -447,8 +453,8 @@
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 0,
-   "new": 0,
+   "entries": 15,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -533,7 +539,7 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 151,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -564,7 +570,7 @@
   },
   "sky-newsroom": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -594,12 +600,12 @@
   },
   "ukipo": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "variety-bbc": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -612,8 +618,8 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 2,
-   "revised": 1,
+   "new": 1,
+   "revised": 0,
    "status": "ok"
   },
   "via-la": {
@@ -636,18 +642,18 @@
   },
   "wtr": {
    "entries": 100,
-   "new": 1,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   }
  },
- "started_at": "2027-01-01T17:31:18Z",
+ "started_at": "2027-01-01T23:47:00Z",
  "totals": {
-  "dropped": 153,
-  "entries": 2931,
-  "failing": 5,
-  "new": 16,
-  "ok": 86,
-  "revised": 1
+  "dropped": 154,
+  "entries": 2965,
+  "failing": 2,
+  "new": 9,
+  "ok": 89,
+  "revised": 0
  }
 }
