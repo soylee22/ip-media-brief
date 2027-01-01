@@ -101,7 +101,7 @@
    "title": "Meeting the Moment: Reclaiming Control of Your Data"
   }
  ],
- "finished_at": "2026-12-31T23:41:00Z",
+ "finished_at": "2027-01-01T07:04:18Z",
  "mode": "normal",
  "sources": {
   "access-advance": {
@@ -117,10 +117,8 @@
    "status": "ok"
   },
   "avanci": {
-   "entries": 0,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "barb": {
    "entries": 0,
@@ -129,8 +127,8 @@
    "status": "ok"
   },
   "bbc-news-entertainment": {
-   "entries": 27,
-   "new": 0,
+   "entries": 24,
+   "new": 3,
    "revised": 0,
    "status": "ok"
   },
@@ -171,7 +169,7 @@
    "status": "ok"
   },
   "cityam-media": {
-   "entries": 0,
+   "entries": 30,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -208,7 +206,7 @@
   },
   "deadline-business": {
    "entries": 12,
-   "new": 4,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -221,7 +219,7 @@
   "deadline-international": {
    "entries": 12,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "deadline-itv": {
@@ -287,18 +285,18 @@
   "ft-media": {
    "entries": 25,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "gn-bbc-charter": {
    "entries": 100,
-   "new": 7,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "gn-bbc-mediacentre": {
    "entries": 100,
-   "new": 2,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -334,7 +332,7 @@
   },
   "gn-epo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -376,7 +374,7 @@
   },
   "gn-sep-frand": {
    "entries": 100,
-   "new": 0,
+   "new": 2,
    "revised": 0,
    "status": "ok"
   },
@@ -400,7 +398,7 @@
   },
   "guardian-bbc": {
    "entries": 20,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -413,7 +411,7 @@
   "guardian-media": {
    "entries": 20,
    "new": 0,
-   "revised": 1,
+   "revised": 0,
    "status": "ok"
   },
   "guardian-tv-industry": {
@@ -453,14 +451,16 @@
    "status": "ok"
   },
   "ipwatchdog": {
-   "entries": 15,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
   "jdsupra-ip": {
-   "error": "AttributeError: object has no attribute 'version'",
-   "status": "error"
+   "entries": 50,
+   "new": 9,
+   "revised": 0,
+   "status": "ok"
   },
   "journalism-co-uk": {
    "entries": 0,
@@ -527,8 +527,8 @@
    "status": "ok"
   },
   "patentlyo": {
-   "entries": 10,
-   "new": 1,
+   "entries": 0,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -539,13 +539,13 @@
    "status": "ok"
   },
   "podnews": {
-   "entries": 0,
-   "new": 0,
+   "entries": 151,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
   "radiotoday": {
-   "entries": 10,
+   "entries": 0,
    "new": 0,
    "revised": 0,
    "status": "ok"
@@ -588,7 +588,7 @@
   },
   "thr-business": {
    "entries": 10,
-   "new": 3,
+   "new": 0,
    "revised": 0,
    "status": "ok"
   },
@@ -600,7 +600,7 @@
   },
   "ukipo": {
    "entries": 100,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -618,7 +618,7 @@
   },
   "variety-global": {
    "entries": 10,
-   "new": 0,
+   "new": 1,
    "revised": 0,
    "status": "ok"
   },
@@ -629,10 +629,8 @@
    "status": "ok"
   },
   "vlv": {
-   "entries": 10,
-   "new": 0,
-   "revised": 0,
-   "status": "ok"
+   "error": "HTTP 415",
+   "status": "error"
   },
   "wipo-press": {
    "entries": 10,
@@ -647,13 +645,13 @@
    "status": "ok"
   }
  },
- "started_at": "2026-12-31T23:40:16Z",
+ "started_at": "2027-01-01T07:03:35Z",
  "totals": {
-  "dropped": 160,
-  "entries": 2990,
-  "failing": 2,
-  "new": 19,
-  "ok": 89,
-  "revised": 3
+  "dropped": 191,
+  "entries": 3173,
+  "failing": 3,
+  "new": 23,
+  "ok": 88,
+  "revised": 0
  }
 }
